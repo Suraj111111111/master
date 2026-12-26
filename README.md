@@ -1,3 +1,4 @@
 # master
-this my first git repository
-author- Suraj darde
+This My First Git Repository
+<br>
+Author- Suraj Darde
